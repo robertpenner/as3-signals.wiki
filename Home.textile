@@ -16,6 +16,6 @@ It's not finished and I am looking for your impressions, critiques and suggestio
 
 == Background on AS3 Events ==
 
- * [http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html My Critique of AS3 Events - Part 1]
- * [http://robertpenner.com/flashblog/2009/09/as3-events-7-things-ive-learned-from.html AS3 Events - 7 things I've learned from community]
- * [http://robertpenner.com/flashblog/2009/09/my-critique-of-as3-events-part-2.html My Critique of AS3 Events - Part 2]
+ * "My Critique of AS3 Events - Part 1":http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html
+ * "AS3 Events - 7 things I've learned from community":http://robertpenner.com/flashblog/2009/09/as3-events-7-things-ive-learned-from.html
+ * "My Critique of AS3 Events - Part 2":http://robertpenner.com/flashblog/2009/09/my-critique-of-as3-events-part-2.html
