@@ -21,3 +21,5 @@ bq. "Robotlegs with AS3 Signals demo application(small survey app) finished, wen
 bq. "updating a recent Flex project and wishing I had #as3signals in it. Resisting the temptation to rip out the events and replace'm." -- "davidortinau":http://twitter.com/davidortinau/statuses/9787095963
 
 bq. "The addOnce and removeAll methods are such wins" -- "BK4D":http://twitter.com/BK4D/statuses/10635393640
+
+bq. "AS3 Signals is brilliant (thanks @BK4D)- http://pv3d.org/2010/01/21/as3-signals-tutorial/  - ditch events now!" -- "terrypaton1":http://twitter.com/terrypaton1/status/10637360816
