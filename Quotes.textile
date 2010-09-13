@@ -42,6 +42,8 @@ bq. "Robert, Thanks so much for Signals! We have been building a pretty major we
 
 bq. "Using #AS3Signals is so nice will say thank you to @robpenner did a great work !" -- "Flashapplicatio":http://twitter.com/Flashapplicatio/statuses/15832760744
 
+bq. "Draaaastically improved 3D rendering performance using #as3signals" -- "pollensoft":http://twitter.com/pollensoft/statuses/15869462698
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
