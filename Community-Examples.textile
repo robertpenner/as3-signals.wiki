@@ -14,6 +14,7 @@ h2. Frameworks and Signals
 h3. Flex
 
 * "Smartypants-ioc and AS3-signals example":http://www.richardlord.net/blog/flexcaster-smartysignals - "Richard Lord":http://twitter.com/richard_lord
+* "Transforming the designer-developer workflow [example code]":http://www.richardlord.net/blog/transforming-the-designer-developer-workflow - "Richard Lord":http://twitter.com/richard_lord
 
 h3. Robotlegs
 
