@@ -61,3 +61,7 @@ bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with a
 bq. "Doing random experiments with #robotlegs, #as3signals and #twitterapi. All in #FDT of course. Greatness." -- "abeldebeer":http://twitter.com/abeldebeer/statuses/15873952134
 
 bq. "Just rigged up #robotlegs #as3signals & #swfaddress on a current project. I think I'm in love." -- "Ryan Kee":http://twitter.com/ryankee/statuses/16783926706
+
+bq. "#FDT4 #Robotlegs #AS3Signals make for a dream team combo. Framework running perfectly and now with forced garbage collection! truly epic!" -- "tindyair":http://twitter.com/tindyair/statuses/17036553308
+
+bq. "My new social experiment/game & widget just launched. A joy to build with #robotlegs and #as3signals !" -- "stray_and_ruby":http://twitter.com/stray_and_ruby/statuses/17005644432
