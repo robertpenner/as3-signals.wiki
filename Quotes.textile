@@ -55,3 +55,5 @@ bq. "Anyone else using robotlegs and as3signals find things to work like magic? 
 bq. "robotlegs and as3signals r a top combo! If your aren't using them you should. Easy to pickup and use." -- "tindyair":http://twitter.com/tindyair/statuses/10999507933
 
 bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
+
+bq. "Doing random experiments with #robotlegs, #as3signals and #twitterapi. All in #FDT of course. Greatness." -- "abeldebeer":http://twitter.com/abeldebeer/statuses/15873952134
