@@ -10,6 +10,7 @@ h2. Concept
  * Listeners subscribe to real objects, not to string-based channels.
  * Event string constants are no longer needed.
  * Signals are inspired by "C# events":http://en.wikipedia.org/wiki/C_Sharp_syntax#Events and  "signals/slots":http://en.wikipedia.org/wiki/Signals_and_slots in Qt. 
+
 h2. Syntax
 
 <pre><code>// with EventDispatcher
