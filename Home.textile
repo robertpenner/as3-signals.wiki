@@ -20,19 +20,9 @@ button.addEventListener(MouseEvent.CLICK, onClick);
 button.clicked.add(onClicked);
 </code></pre>
 
-h2. [[Features]]
-
-h2. [[Hello World]]
-
-h2. [[Philosophy]]
-
-h2. [[Under Consideration]]
-
-
 I am still looking for impressions, critiques and suggestions.  
 My email is info _at_ robertpenner.com.
 I'm "@robpenner on Twitter":http://twitter.com/robpenner.
-
 
 h2. Background on AS3 Events
 
