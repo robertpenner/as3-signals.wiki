@@ -13,12 +13,12 @@ signal.dispatch(theEvent);   // result: theListener is called, signal now has no
 
  * Any object type can be dispatched to listeners. But using IEvent will enable full functionality.
  * Any number of arguments can be dispatched to listeners, from zero to many.
- * A Signal can be initialized with an event class that will validate event objects on dispatch (optional):
-<pre><code>progress = new Signal(ProgressEvent);
+ * A Signal can be initialized with optional value classes that will validate value objects on dispatch (optional):
+<pre><code>progress = new Signal(String, int);
 //later:
-progress.dispatch(new NotProgressEvent()); // will throw ArgumentError
+progress.dispatch('The Answer', 42.5); // will throw ArgumentError
 </code></pre>
 
- * If the Signal's event class is specified, each listener is checked on `add()` to ensure it declares at least one argument. 
+ * If the Signal has any value classes specified, each listener is checked on `add()` to ensure it declares enough arguments for the value objects. 
  * Signals can be placed in interfaces to indicate the events dispatched by a class.
  * Events can bubble recursively through `.parent` independent of the display list (experimental).
