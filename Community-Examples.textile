@@ -7,6 +7,7 @@ h2. General Usage
 * "ActionScript signals, events and interfaces":http://www.davidarno.org/2010/02/24/actionscript-signals-events-and-interfaces/ - "David Arno":http://twitter.com/davidarno
 * "Replacing Events with AS3Signals":http://www.pleribus.com/index.php/2010/02/replacing-events-with-as3signals/ - "Clint Hannaford":http://twitter.com/clint_hannaford
 * "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904 - "Eric Smith":http://twitter.com/blueflamedev
+* "Replacing ENTER_FRAME":http://alecmce.com/as3/replacing-enter_frame - "Alec McEachran":http://twitter.com/alecmce
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
 
 h2. Frameworks and Signals
