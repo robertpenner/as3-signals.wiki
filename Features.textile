@@ -21,4 +21,3 @@ progress.dispatch(new NotProgressEvent()); // will throw ArgumentError
  * If the Signal's event class is specified, each listener is checked on `add()` to ensure it declares at least one argument. 
  * Signals can be placed in interfaces to indicate the events dispatched by a class.
  * Events can bubble recursively through `.parent` independent of the display list (experimental).
- * Code was developed test-first.
