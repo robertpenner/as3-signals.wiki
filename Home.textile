@@ -11,6 +11,12 @@ h2. Concept
  * Listeners subscribe to real objects, not to string-based channels.
  * Event string constants are no longer needed.
 
+h3. [[Syntax]]
+
+h3. [[Features]]
+
+h3. [[Philosophy]]
+
 h2. Background on AS3 Events
 
  * "My Critique of AS3 Events - Part 1":http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html
