@@ -3,7 +3,7 @@
 </code></pre>
 
  * Retrieve the number of listeners:
-<pre><code>var numListeners:uint = signal.length;
+<pre><code>signal.numListeners;
 </code></pre>
 
  * Listeners can be added for a one-time call and removed automatically on dispatch:
