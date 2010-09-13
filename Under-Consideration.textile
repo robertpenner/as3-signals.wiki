@@ -1,5 +1,5 @@
  * figure out when an event should be cloned
- * listener priorities
+ * listener priorities (started)
  * stopping propagation
  * preventing default behavior
  * creating "SimpleEvent" and/or "SimpleSignal" for core dispatching without bubbling, etc.
