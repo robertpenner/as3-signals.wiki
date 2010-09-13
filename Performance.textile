@@ -10,9 +10,8 @@ However, Jackson found Signals and AS3 Events to be about the same speed on Wind
 
 h3. "Signal Dispatch Optimization":http://github.com/robertpenner/as3-signals/commit/27880b79ad6925cf7e433219991344ffce942b8d - 2010-02-09
 
-Jackson Dunstan's findings motivated an optimization of Signal dispatching.
-The main slowdown was caused by cloning the listeners array in dispatch().
-The cloning was moved out to other methods so that dispatch() could run faster.
+To avoid slowdown caused by cloning the listeners array in dispatch(),
+the cloning was moved out to other methods.
 
 h3. "Introducing TurboSignals":http://jacksondunstan.com/articles/585 - 2010-02-16
 
