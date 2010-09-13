@@ -25,3 +25,5 @@ bq. "The addOnce and removeAll methods are such wins" -- "BK4D":http://twitter.c
 bq. "AS3 Signals is brilliant (thanks @BK4D)- http://pv3d.org/2010/01/21/as3-signals-tutorial/  - ditch events now!" -- "terrypaton1":http://twitter.com/terrypaton1/status/10637360816
 
 bq. "Just switched my current project to #as3signals! yeah it really rocks ! :)" -- "quetru":http://twitter.com/quetru/statuses/10678391795
+
+bq. "just update my small #robotlegs app to use #as3signal and #SignalCommandMap - amazingly clean code." -- "piercer":http://twitter.com/piercer/statuses/10832102406
