@@ -14,7 +14,7 @@ signal.dispatch(theEvent);   // result: theListener is called, signal now has no
  * Any object type can be dispatched to listeners. But using IEvent will enable full functionality.
  * Any number of arguments can be dispatched to listeners, from zero to many.
  * A Signal can be initialized with an event class that will validate event objects on dispatch (optional):
-<pre><code>progress = new Signal(this, ProgressEvent);
+<pre><code>progress = new Signal(ProgressEvent);
 //later:
 progress.dispatch(new NotProgressEvent()); // will throw ArgumentError
 </code></pre>
