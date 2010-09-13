@@ -47,37 +47,6 @@ protected function onItemReady(e:ReadyEvent):void { ... }
 item.ready.add(onItemReady);
 }}}
 
-== Features ==
-
- * Remove all event listeners:
-{{{
-signal.removeAll();
-}}}
-
- * Retrieve the number of listeners:
-{{{
-var numListeners:uint = signal.length;
-}}}
-
- * Listeners can be added for a one-time call and removed automatically on dispatch:
-{{{
-signal.addOnce(theListener); // result: signal has one listener
-signal.dispatch(theEvent);   // result: theListener is called, signal now has no listeners
-}}}
-
- * Any object type can be dispatched to listeners. But using IEvent will enable full functionality.
- * A Signal can be initialized with an event class that will validate event objects on dispatch (optional):
-{{{
- progress = new Signal(this, ProgressEvent);
- //later:
- progress.dispatch(new NotProgressEvent()); // will throw ArgumentError
-}}}
-
- * If the Signal's event class is specified, each listener is checked on `add()` to ensure it declares at least one argument. 
- * Signals can be placed in interfaces to indicate the events dispatched by a class.
- * Events can bubble recursively through `.parent` independent of the display list (experimental).
- * Code was developed test-first.
-
 == Background on AS3 Events ==
 
  * [http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html My Critique of AS3 Events - Part 1]
