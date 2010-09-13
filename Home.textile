@@ -14,39 +14,6 @@ It's not finished and I am looking for your impressions, critiques and suggestio
  * Listeners subscribe to real objects, not to string-based channels.
  * Event string constants are no longer needed.
 
-== Syntax ==
- * comparison:
-{{{
-// with EventDispatcher
-button.addEventListener(MouseEvent.CLICK, onClick);
-
-// Signal equivalent
-button.click.add(onClick);
-}}}
- * Create a Signal for a class:
-{{{
-////// in Item class:
-// Recommended: make the signal read-only.
-protected var _ready:Signal;
-public function get ready():Signal { return _ready; }
-
-public function Item()
-{
-	_ready = new Signal(this, ReadyEvent);
-}
-
-protected function sendReady():void
-{
-	_ready.dispatch(new ReadyEvent());
-}
-
-////// in another class:
-var item:Item = new Item();
-protected function onItemReady(e:ReadyEvent):void { ... }
-
-item.ready.add(onItemReady);
-}}}
-
 == Background on AS3 Events ==
 
  * [http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html My Critique of AS3 Events - Part 1]
