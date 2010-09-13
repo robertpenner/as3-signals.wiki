@@ -3,3 +3,4 @@
  * stopping propagation
  * preventing default behavior
  * creating "SimpleEvent" and/or "SimpleSignal" for core dispatching without bubbling, etc.
+ * allowing additional parameters on dispatch()
