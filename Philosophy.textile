@@ -5,5 +5,4 @@
  * Event classes should focus on the data they contain, not on who sends them.
  * Event classes should not contain string constants that various other classes use.
  * Test-Driven Development (TDD) is essential and fun.
- * So far, not a single "static" keyword in the source.
  * No singletons.
