@@ -8,6 +8,7 @@ h1. Projects Using Signals
 * "Dwarf":http://github.com/destroytoday/Dwarf - A lightweight AIR screen toolbox app.
 * "Fotolia AS3":http://code.google.com/p/fotolia-as3-api/ - API for accessing Fotolia stock photo service.
 * "iGitIt":http://github.com/theflashbum/iGitIt - A Flash Github Client.
+* "Logicly":http://logic.ly/help/about.html - Simulates digital logic. Drag and drop logic gates representing boolean logic functions to build simple digital circuits.
 * "Monster Ball":http://www.kongregate.com/games/dulldudegames/monster-ball - game by "Iain Lobb":http://blog.iainlobb.com/
 * "PureMVC AS3 Multicore: as3Signals branch":http://github.com/piercer/puremvc-as3-multicore/tree/as3Signals
 * "RichTextFormat-Classes":http://github.com/richtextformat/RichTextFormat-Classes - See "SignalBox":http://github.com/richtextformat/RichTextFormat-Classes/blob/master/uk/co/richtextformat/signals/SignalBox.as
