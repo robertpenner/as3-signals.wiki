@@ -11,6 +11,10 @@ h2. General Usage
 
 h2. Frameworks and Signals
 
+h3. Flex
+
+* "Smartypants-ioc and AS3-signals example":http://www.richardlord.net/blog/flexcaster-smartysignals - "Richard Lord":http://twitter.com/richard_lord
+
 h3. Robotlegs
 
 * "Robotlegs Pong":http://alecmce.com/library/robotlegspong1 - "Alec McEachran":http://twitter.com/alecmce
