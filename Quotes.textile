@@ -22,6 +22,8 @@ bq. "Just switched my current project to #as3signals! yeah it really rocks ! :)"
 
 bq. "hah! I just got what as3-signals is all about - and I really dig it!" -- "manufaktor":http://twitter.com/manufaktor/statuses/10841392314
 
+bq. "Holy crap AS3 Signals makes life a lot easier. Just setup a bunch of stuff so quickly. Sweeeeeet!" -- "terrypaton1":http://twitter.com/terrypaton1/statuses/11218407643
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
