@@ -1,7 +1,6 @@
-
 h3. Robotlegs
 
-* "Robotlegs Image Gallery Example using AS3-Signals and the Presentation Model":http://joelhooks.com/2010/01/16/robotlegs-image-gallery-example-using-as3-signals-and-the-presentation-model/
+* "Robotlegs Image Gallery Example using AS3-Signals and the Presentation Model":http://joelhooks.com/2010/01/16/robotlegs-image-gallery-example-using-as3-signals-and-the-presentation-model/ - "Joel Hooks":http://twitter.com/jhooks
 
 h3. Swiz
 
