@@ -3,6 +3,7 @@ h2. General Usage
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
 * "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - TK Assembled
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
+* "Robotlegs and Signals Talk":http://flashbrighton.org/?p=524 - "Flash Brighton":http://flashbrighton.org
 
 h2. Frameworks and Signals
 
