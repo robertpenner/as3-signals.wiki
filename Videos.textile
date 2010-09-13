@@ -1,0 +1,2 @@
+* "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ by John Lindquist from Papervision3D
+* "AS3 Signals Presentation":http://pv3d.org/2010/01/21/as3-signals-tutorial/ by Peter Elst from Flex at Beach, Chennai, India
