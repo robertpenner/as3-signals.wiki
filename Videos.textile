@@ -1,6 +1,6 @@
 h3. "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ (17:18)
 
-John Lindquist from Papervision3D demos the speed and ease of coding with Signals using FDT. 
+"John Lindquist":http://twitter.com/johnlindquist from "Papervision3D":http://pv3d.org/ demos the speed and ease of coding with Signals using FDT. 
 He demos Signal, DeluxeSignal and NativeSignal with simple and fun examples.
 
 h3.  "AS3 Signals Presentation":http://www.youtube.com/user/flexatbeach#g/c/1D1DA17CD5DBE567 (38:00)
