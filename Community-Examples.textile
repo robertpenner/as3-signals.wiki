@@ -41,5 +41,6 @@ h3. PureMVC
 h3. FlexUnit
 
 * "FlexUnit Async test support for as3-signals":http://github.com/eidiot/as3-signals-utilities-async - "eidiot":http://twitter.com/eidiot
+* "Using Signals in FlexUnit 4 Asynchronous tests":http://www.developsigner.com/blog/2010/04/01/using-signals-in-flexunit-4-asynchronous-tests - "Kristofer Joseph":http://www.developsigner.com/blog/
 
 
