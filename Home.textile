@@ -1,7 +1,7 @@
 h1. Signals: Think Outside the Event.
 
 *Signals* are light-weight, strongly-typed AS3 messaging tools.
-Send what you want without limitations and boilerplate.
+Wire your application with better APIs and less boilerplate than AS3 Events.
 
 h2. Concept
 
