@@ -29,3 +29,5 @@ bq. "Just switched my current project to #as3signals! yeah it really rocks ! :)"
 bq. "just update my small #robotlegs app to use #as3signals and #SignalCommandMap - amazingly clean code." -- "piercer":http://twitter.com/piercer/statuses/10832102406
 
 bq. "hah! I just got what as3-signals is all about - and I really dig it!" -- "manufaktor":http://twitter.com/manufaktor/statuses/10841392314
+
+bq. "Anyone else using robotlegs and as3signals find things to work like magic? Blowing my mind." -- "ninjaparade":http://twitter.com/ninjaparade/statuses/10953993394
