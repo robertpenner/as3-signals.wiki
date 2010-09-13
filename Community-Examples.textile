@@ -43,4 +43,7 @@ h3. FlexUnit
 * "FlexUnit Async test support for as3-signals":http://github.com/eidiot/as3-signals-utilities-async - "eidiot":http://twitter.com/eidiot
 * "Using Signals in FlexUnit 4 Asynchronous tests":http://www.developsigner.com/blog/2010/04/01/using-signals-in-flexunit-4-asynchronous-tests - "Kristofer Joseph":http://www.developsigner.com/blog/
 
+h3. AsUnit
+
+* "Unit testing Signal implementation":http://destroytoday.com/blog/2010/03/unit-testing-signal-implementation/ - "Jonnie Holliday":http://destroytoday.com/blog/about/
 
