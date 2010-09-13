@@ -1,2 +1,9 @@
-* "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ by John Lindquist from Papervision3D
-* "AS3 Signals Presentation":http://pv3d.org/2010/01/21/as3-signals-tutorial/ by Peter Elst from Flex at Beach, Chennai, India
+h3. "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ 
+
+-- John Lindquist from Papervision3D
+
+h3.  "AS3 Signals Presentation":http://pv3d.org/2010/01/21/as3-signals-tutorial/
+
+-- Peter Elst from Flex at Beach, Chennai, India
+
+h3. "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904
