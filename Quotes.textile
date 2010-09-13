@@ -13,3 +13,5 @@ bq. "Definitely, everybody should be using #as3Signals I love it." -- "diegoxleo
 bq. "#AS3Signals + #FlexUnit4 = great match. #actionscript" -- "jayfour000":http://twitter.com/jayfour000/statuses/9187239788
 
 bq. "I’ve been playing with AS3Signals lately, and think I will be replacing flash events with it on all future projects. It’s so simple!" -- "Clint Hannaford":http://www.pleribus.com/index.php/2010/02/replacing-events-with-as3signals/
+
+bq. "AS3-Signals - fantastic utility for handling custom events." -- "bensonarts":http://twitter.com/bensonarts/statuses/9641742383
