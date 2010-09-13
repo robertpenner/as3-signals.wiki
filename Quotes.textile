@@ -1,0 +1,3 @@
+
+
+* "Wrote my first real use of as3signals today. Definitely can see how this will speed up writing! addOnce, removeAll; love!" -- "typeoneerror":http://twitter.com/typeoneerror/statuses/9598865947
