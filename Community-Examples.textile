@@ -26,6 +26,7 @@ h3. Robotlegs
 * "Robotlegs and Signals Talk":http://flashbrighton.org/?p=524 - "Flash Brighton":http://flashbrighton.org
 * "Why Robotlegs benefits from AS3-Signals":http://markstar.co.uk/blog/2010/flashplatform/why-robotlegs-benefits-from-as3-signals/ - "Mark Starling":http://twitter.com/mark_star
 * "Robotlegs and AS3Signals Example":http://www.newtriks.com/?p=785 - "Simon Bailey":http://twitter.com/newtriks
+* "RobotSignals: Combining RobotLegs with Robert Penner’s Signals":http://richtextformat.co.uk/blog/?p=445 - "Richard Willis":http://richtextformat.co.uk/blog/?page_id=60
 
 h3. Swiz
 
