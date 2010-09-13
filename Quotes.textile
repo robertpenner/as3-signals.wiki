@@ -1,5 +1,7 @@
+bq. "Wrote my first real use of as3signals today. Definitely can see how this will speed up writing! addOnce, removeAll; love!" -- "typeoneerror":http://twitter.com/typeoneerror/statuses/9598865947
 
-* "Wrote my first real use of as3signals today. Definitely can see how this will speed up writing! addOnce, removeAll; love!" -- "typeoneerror":http://twitter.com/typeoneerror/statuses/9598865947
-* "Used as3signals from @robpenner for the first time on the weekend. Clean and easy! It's definitely got it's place in my toolbox!" -- "vitch":http://twitter.com/vitch/statuses/9506828941
-* "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
-* "Painstaking conversion of large PureMVC app from native events to #as3signals is quite a lot of work, but worth it in terms of performance." -- "mbritton":http://twitter.com/mbritton/statuses/9440809821
+bq. "Used as3signals from @robpenner for the first time on the weekend. Clean and easy! It's definitely got it's place in my toolbox!" -- "vitch":http://twitter.com/vitch/statuses/9506828941
+
+bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
+
+bq. "Painstaking conversion of large PureMVC app from native events to #as3signals is quite a lot of work, but worth it in terms of performance." -- "mbritton":http://twitter.com/mbritton/statuses/9440809821
