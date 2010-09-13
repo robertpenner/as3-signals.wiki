@@ -9,7 +9,7 @@ h2. General Usage
 * "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904 - "Eric Smith":http://twitter.com/blueflamedev
 * "Replacing ENTER_FRAME":http://alecmce.com/as3/replacing-enter_frame - "Alec McEachran":http://twitter.com/alecmce
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
-* "AS3 Signals bubbling from nested sprites":http://www.dehash.com/?p=241
+* "AS3 Signals bubbling from nested sprites":http://www.dehash.com/?p=241 - "dehash":http://www.dehash.com/
 
 h2. Frameworks and Signals
 
