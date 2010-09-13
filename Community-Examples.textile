@@ -1,6 +1,8 @@
+
 h3. Robotlegs
 
 * "Robotlegs Image Gallery Example using AS3-Signals and the Presentation Model":http://joelhooks.com/2010/01/16/robotlegs-image-gallery-example-using-as3-signals-and-the-presentation-model/ - "Joel Hooks":http://twitter.com/jhooks
+* "Demo for xrope using Minimal Comps, Robotlegs and AS3 Signals":http://eidiot.net/en/2010/03/17/demo-for-xrope/ - "eidiot":http://twitter.com/eidiot
 
 h3. Swiz
 
