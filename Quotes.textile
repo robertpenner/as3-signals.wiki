@@ -40,6 +40,8 @@ bq. "finally getting to use #as3Signals and all I can say is ahhhhhhhh....thank 
 
 bq. "Robert, Thanks so much for Signals! We have been building a pretty major web application over at Dedoose and I was running into some serious performance issues with Axiis Visualizations running so many frigging events. Converted a lot of that into Signals and performance skyrocketed! Thanks again for your awesome contributions to the community!" -- "JTtheGeek":http://flashblog.robertpenner.com/2009/09/as3-signals-getting-stronger.html#c4857264026338875100
 
+bq. "Using #AS3Signals is so nice will say thank you to @robpenner did a great work !" -- "Flashapplicatio":http://twitter.com/Flashapplicatio/statuses/15832760744
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
