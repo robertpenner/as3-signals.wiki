@@ -1,3 +1,5 @@
+Signals have many features not available from Flash's EventDispatcher.
+
  * Remove all event listeners:
 <pre><code>signal.removeAll();
 </code></pre>
