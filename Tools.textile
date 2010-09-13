@@ -6,7 +6,7 @@ h3. FDT
 
 h3. Flash Builder
 
-* "AS3 Signals Template for SourceMate plugin":http://www.numbknuckle.com/2010/03/23/sourcemate-as3signals-template/
+* "AS3 Signals Template for SourceMate plugin":http://www.numbknuckle.com/2010/03/23/sourcemate-as3signals-template/ -- "Brian Connatser":http://twitter.com/connatser
 
 h2. Unit Testing
 
