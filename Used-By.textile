@@ -5,6 +5,7 @@
 * "Dwarf":http://github.com/destroytoday/Dwarf - A lightweight AIR screen toolbox app.
 * "Fotolia AS3":http://code.google.com/p/fotolia-as3-api/ - API for accessing Fotolia stock photo service.
 * "PureMVC AS3 Multicore: as3Signals branch":http://github.com/piercer/puremvc-as3-multicore/tree/as3Signals
+* "RichTextFormat-Classes":http://github.com/richtextformat/RichTextFormat-Classes - See "SignalBox":http://github.com/richtextformat/RichTextFormat-Classes/blob/master/uk/co/richtextformat/signals/SignalBox.as
 * "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal - Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands 
 * "SWFAddress":http://www.kilometer0.com/blog/code/swfaddress-and-as3signals/ - Deep linking for Flash and Ajax.
 * "TwitterAspirin":http://github.com/destroytoday/TwitterAspirin - An AS3 Twitter API painkiller.
