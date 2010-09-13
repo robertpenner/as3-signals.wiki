@@ -28,6 +28,10 @@ bq. "@dansiger I am also a fan of AS3Signals and have been preaching it to my co
 
 bq. "Solved one situation using #as3signals which I would have never ever achieved using Events." -- "flashchemist":http://twitter.com/flashchemist/statuses/12563781646
 
+bq. "I love AS3signals. It's made my life easier. Thanks, @robpenner" -- "fivetwelve":http://twitter.com/fivetwelve
+
+bq. "The reduced boilerplate code required is worth the switch to #AS3Signals alone." -- "Dustin Senos":http://dustinsenos.com
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
