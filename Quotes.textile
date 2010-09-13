@@ -44,6 +44,8 @@ bq. "Using #AS3Signals is so nice will say thank you to @robpenner did a great w
 
 bq. "Draaaastically improved 3D rendering performance using #as3signals" -- "pollensoft":http://twitter.com/pollensoft/statuses/15869462698
 
+bq. "part of me doesn't want to adopt #as3signals. The masochistic part that likes to write lines and lines of boilerplate code." -- "ramio":http://twitter.com/ramio/statuses/17313416346
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
