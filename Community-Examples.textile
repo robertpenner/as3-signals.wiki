@@ -1,5 +1,8 @@
+* "Introducing the XMLLoader class":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
+
 h3. Robotlegs
 
+* "Robotlegs Pong":http://alecmce.com/library/robotlegspong1 - "Alec McEachran":http://twitter.com/alecmce
 * "Robotlegs Image Gallery Example using AS3-Signals and the Presentation Model":http://joelhooks.com/2010/01/16/robotlegs-image-gallery-example-using-as3-signals-and-the-presentation-model/ - "Joel Hooks":http://twitter.com/jhooks
 * "Demo for xrope using Minimal Comps, Robotlegs and AS3 Signals":http://eidiot.net/en/2010/03/17/demo-for-xrope/ - "eidiot":http://twitter.com/eidiot
 
