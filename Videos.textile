@@ -10,3 +10,7 @@ h3.  "AS3 Signals Presentation":http://www.youtube.com/user/flexatbeach#g/c/1D1D
 h3. "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904 (7:07)
 
 "Eric Smith":http://twitter.com/blueflamedev shows how to hook up to Signals in the "Citrus Game Engine":http://citrusengine.com/ to handle game events.
+
+h3. "Search Widget – Robotlegs, Signals, Flight, Minimal Comps, Yahoo Astra":http://pv3d.org/2010/04/18/search-widget-robotlegs-signals-flight-minimal-comps-yahoo-astra/ (16:49)
+
+"John Lindquist":http://twitter.com/johnlindquist integrates 5 open source libraries to build something useful in under 20 minutes. How does he do it?
