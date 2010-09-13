@@ -37,6 +37,7 @@ h3. Swiz
 * "Swignalz!":http://odoe.net/blog/?p=47 - "odoenet":http://twitter.com/odoenet
 * "Swiz, AS3-Signals, and [Inject] FTW":http://www.benclinkinbeard.com/2010/02/swiz-as3-signals-and-inject-ftw/ - "Ben Clinkinbeard":http://twitter.com/bclinkinbeard
 * "Swiz, Signals and [MediateSignal]":http://blog.foomonger.com/2010/02/26/swiz-signals-and-mediatesignal/ - "Sam Ahn":http://www.linkedin.com/in/samahn
+* "Generic DAO in AS3 using Swiz and Signals":http://nsdevaraj.wordpress.com/2010/05/11/generic-dao-in-as3/ - "Devaraj":http://twitter.com/nsdevaraj
 
 h3. PureMVC
 
