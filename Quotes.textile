@@ -48,6 +48,9 @@ bq. "part of me doesn't want to adopt #as3signals. The masochistic part that lik
 
 bq. "@raptros_ Given what it is, though, #as3signals is the better choice for many situations." -- "Troy Gilbert":http://twitter.com/troygilbert/statuses/20075022417
 
+bq. "Ooh... Aerial-CMS + as3-signals = incredibly quick scaffolding of RIAs! Blog post to come soon" -- "dannykopping":http://twitter.com/dannykopping/statuses/20962429277
+
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
