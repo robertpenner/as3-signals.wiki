@@ -1,4 +1,5 @@
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
+* "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
 
 h3. Robotlegs
 
