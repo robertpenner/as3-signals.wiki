@@ -15,3 +15,8 @@ The main slowdown was caused by cloning the listeners array in dispatch().
 The cloning was moved out to other methods so that dispatch() could run faster.
 
 h3. "Introducing TurboSignals":http://jacksondunstan.com/articles/585 - 2010-02-16
+
+Jackson Dunstan introduced the TurboSignals library, which is significantly faster than AS3 Signals.
+The TurboSignals API is designed a little differently to use Jackson's "Runnable":http://jacksondunstan.com/articles/323 approach.
+Jackson tested the newly optimized version of Signal and commented:
+bq. as3signals is itself 4-13x faster than the Event/EventDispatcher system. 
