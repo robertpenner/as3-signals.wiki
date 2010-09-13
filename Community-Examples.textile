@@ -28,6 +28,7 @@ h3. Robotlegs
 * "Why Robotlegs benefits from AS3-Signals":http://markstar.co.uk/blog/2010/flashplatform/why-robotlegs-benefits-from-as3-signals/ - "Mark Starling":http://twitter.com/mark_star
 * "Robotlegs and AS3Signals Example":http://www.newtriks.com/?p=785 - "Simon Bailey":http://twitter.com/newtriks
 * "RobotSignals: Combining RobotLegs with Robert Penner’s Signals":http://richtextformat.co.uk/blog/?p=445 - "Richard Willis":http://richtextformat.co.uk/blog/?page_id=60
+* "SWFAddress + AS3Signals + RobotLegs Demo":http://www.kilometer0.com/blog/2010/03/27/swfaddress-as3signals-robotlegs-demo/ - "Kilometer0":http://www.kilometer0.com/about.php
 
 h3. Swiz
 
