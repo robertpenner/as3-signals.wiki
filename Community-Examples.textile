@@ -2,7 +2,7 @@ h2. General Usage
 
 * "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ - "John Lindquist":http://twitter.com/johnlindquist
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
-* "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - TK Assembled
+* "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - "TK Assembled":http://blog.tkassembled.com/
 * "IVisible Interface with Signals":http://snipt.org/wSm - "Diego Ponce de León":http://twitter.com/diegoxleon
 * "ActionScript signals, events and interfaces":http://www.davidarno.org/2010/02/24/actionscript-signals-events-and-interfaces/ - "David Arno":http://twitter.com/davidarno
 * "Replacing Events with AS3Signals":http://www.pleribus.com/index.php/2010/02/replacing-events-with-as3signals/ - "Clint Hannaford":http://twitter.com/clint_hannaford
