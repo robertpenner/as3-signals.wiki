@@ -32,6 +32,12 @@ bq. "I love AS3signals. It's made my life easier. Thanks, @robpenner" -- "fivetw
 
 bq. "The reduced boilerplate code required is worth the switch to #AS3Signals alone." -- "Dustin Senos":http://twitter.com/_ds/status/14458243882
 
+bq. "Second day playing with #AS3signals. They are easier and more pragmatic than AS3 native events." -- "Dustin Senos":http://twitter.com/_ds/statuses/14669414822
+
+bq. "How much am I loving #as3signals today? A lot, thank you." -- "fixative":http://twitter.com/Fixative/statuses/14645806149
+
+bq. "finally getting to use #as3Signals and all I can say is ahhhhhhhh....thank you @robpenner!" -- "flaShape":http://twitter.com/flashape/statuses/14787801118
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
