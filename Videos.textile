@@ -21,7 +21,7 @@ h3. "AsyncCommand with Robotlegs, Signals, Flight, MinimalComps":http://johnlind
 
 h3. "Robotlegs and Signals Code Generation":http://johnlindquist.com/2010/06/03/robotlegs-and-signals-code-generation/ (1:27)
 
-"John Lindquist":http://twitter.com/johnlindquist uses Ant to generates Signal subclasses that work well with the "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal.
+"John Lindquist":http://twitter.com/johnlindquist uses Ant to generates Signal subclasses and Commands to use with the "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal.
 
 
 
