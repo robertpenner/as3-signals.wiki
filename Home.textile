@@ -4,8 +4,7 @@ It's in the early stages and I am looking for your impressions, critiques and su
 My email is info _at_ robertpenner.com.
 I'm "@robpenner on Twitter":http://twitter.com/robpenner.
 
- * "Browse source code":http://github.com/robertpenner/as3-signals/tree/9b24cfa85fa0d9bd8799241fd5bc8b378a014e44/src/com/robertpenner/signals
- * "Browse unit tests":http://github.com/robertpenner/as3-signals/tree/9b24cfa85fa0d9bd8799241fd5bc8b378a014e44/tests/com/robertpenner/signals
+ * "Browse source code":http://github.com/robertpenner/as3-signals/tree/master
 
 h2. Concept
 
