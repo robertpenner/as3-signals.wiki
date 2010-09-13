@@ -13,10 +13,12 @@ Signals have many features not available from Flash's EventDispatcher.
 signal.dispatch(theEvent);   // result: theListener is called, signal now has no listeners
 </code></pre>
 
- * Any object type can be dispatched to listeners. But using IEvent will enable full functionality.
+ * Any object type can be dispatched to listeners; no flash.events.Event restriction.
+ * You can dispatch your value objects themselves and avoid creating so many Event subclasses.
  * Any number of arguments can be dispatched to listeners, from zero to many.
  * A Signal can be initialized with optional value classes that will validate value objects on dispatch (optional):
-<pre><code>progress = new Signal(String, int);
+<pre><code>// A Signal that will dispatch a String and an integer:
+progress = new Signal(String, int);
 //later:
 progress.dispatch(); // will throw ArgumentError 
 progress.dispatch('The Answer'); // will throw ArgumentError 
