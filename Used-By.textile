@@ -12,6 +12,7 @@ h1. Projects Using Signals
 * "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal - Robotlegs extension to facilitate the use of AS3-Signals with Robotlegs commands 
 * "SpriteMite":http://spritemite.com/ - a dedicated pixel art editor built on Adobe AIR.
 * "StarRequests":http://markstar.co.uk/blog/2010/flashplatform/actionscript/starrequests-making-modular-requests-using-as3-signals/ - Making modular requests using AS3 Signals
+* "State Machine Utility":http://github.com/neilmanuell/robotlegs-utilities-StateMachine - Finite State Machine for Robotlegs by Neil Manuell, forked from Joel Hooks' port of the PureMVC version 
 * "SWFAddress":http://www.kilometer0.com/blog/code/swfaddress-and-as3signals/ - Deep linking for Flash and Ajax.
 * "TwitterAspirin":http://github.com/destroytoday/TwitterAspirin - An AS3 Twitter API painkiller.
 * "UploadManager: Flash + .NET":http://snipt.org/Kgv
