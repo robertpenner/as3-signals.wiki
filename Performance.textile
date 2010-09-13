@@ -1,14 +1,17 @@
-
 h3. "Event and Signals -- Performance Tests":http://alecmce.com/as3/events-and-signals-performance-tests - 2010-01-26
 
 Alec McEachran found that Signals are significantly faster than AS3 Events on Mac OS X.
-Signal dispatching was optimized at a later date.
 
 h3. "Callback Strategies":http://jacksondunstan.com/articles/573 - 2010-02-01
 
 Jackson Dunstan compared Signals to several other approaches.
 He confirmed Alec's findings that Signals are significantly faster than AS3 Events on Mac OS X.
 However, Jackson found Signals and AS3 Events to be about the same speed on Windows XP.
-Signals were optimized soon afterward by moving the listeners array cloning out of dispatch().
 
-h3. "Introducing TurboSignals":http://jacksondunstan.com/articles/585
+h3. "Signal Dispatch Optimization":http://github.com/robertpenner/as3-signals/commit/27880b79ad6925cf7e433219991344ffce942b8d
+
+Jackson Dunstan's findings motivated an optimization of Signal dispatching.
+The main slowdown was caused by cloning the listeners array in dispatch().
+The cloning was moved out to other methods so that dispatch() could run faster.
+
+h3. "Introducing TurboSignals":http://jacksondunstan.com/articles/585 - 2010-02-16
