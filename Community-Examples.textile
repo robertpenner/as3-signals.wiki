@@ -4,6 +4,7 @@ h2. General Usage
 * "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - TK Assembled
 * "IVisible Interface with Signals":http://snipt.org/wSm - "Diego Ponce de León":http://twitter.com/diegoxleon
 * "ActionScript signals, events and interfaces":http://www.davidarno.org/2010/02/24/actionscript-signals-events-and-interfaces/ - "David Arno":http://twitter.com/davidarno
+* "Replacing Events with AS3Signals":http://www.pleribus.com/index.php/2010/02/replacing-events-with-as3signals/ - "Clint Hannaford":http://twitter.com/clint_hannaford
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
 
 h2. Frameworks and Signals
