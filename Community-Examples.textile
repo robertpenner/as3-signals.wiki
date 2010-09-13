@@ -1,4 +1,4 @@
-* "Introducing the XMLLoader class":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
+* "Introducing the XMLLoader class [uses signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
 
 h3. Robotlegs
 
