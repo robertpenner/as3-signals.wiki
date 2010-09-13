@@ -32,4 +32,6 @@ bq. "just update my small #robotlegs app to use #as3signals and #SignalCommandMa
 
 bq. "Anyone else using robotlegs and as3signals find things to work like magic? Blowing my mind." -- "ninjaparade":http://twitter.com/ninjaparade/statuses/10953993394
 
+bq. "robotlegs and as3signals r a top combo! If your aren't using them you should. Easy to pickup and use." -- "tindyair":http://twitter.com/tindyair/statuses/10999507933
+
 bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
