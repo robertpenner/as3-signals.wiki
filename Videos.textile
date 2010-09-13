@@ -5,7 +5,7 @@ He demos Signal, DeluxeSignal and NativeSignal with simple and fun examples.
 
 h3.  "AS3 Signals Presentation":http://www.youtube.com/user/flexatbeach#g/c/1D1DA17CD5DBE567 (38:00)
 
-"Peter Elst":http://twitter.com/peterelst explains Signals at the Flex at Beach conference in Chennai, India.
+"Peter Elst":http://twitter.com/peterelst explains Signals at the "Flex at Beach conference":http://sites.google.com/site/nsdevaraj/ in Chennai, India.
 
 h3. "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904 (7:07)
 
