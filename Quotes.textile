@@ -2,8 +2,6 @@ bq. "Wrote my first real use of as3signals today. Definitely can see how this wi
 
 bq. "Used as3signals from @robpenner for the first time on the weekend. Clean and easy! It's definitely got it's place in my toolbox!" -- "vitch":http://twitter.com/vitch/statuses/9506828941
 
-bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
-
 bq. "Hmm, #as3Signals is good - mad professor hat on - more later" -- "piercer":http://twitter.com/piercer/statuses/9378956974
 
 bq. "Definitely, everybody should be using #as3Signals I love it." -- "diegoxleon":http://twitter.com/diegoxleon/statuses/9308777634
@@ -26,10 +24,12 @@ bq. "hah! I just got what as3-signals is all about - and I really dig it!" -- "m
 
 h3. Frameworks and Signals
 
-bq. "So if your place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
+bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
 
 bq. "Robotlegs with AS3 Signals demo application(small survey app) finished, went smoother then I thought it would be. They both rock!" -- "SlevinBE":http://twitter.com/SlevinBE/statuses/9791339542
 
 bq. "just update my small #robotlegs app to use #as3signals and #SignalCommandMap - amazingly clean code." -- "piercer":http://twitter.com/piercer/statuses/10832102406
 
 bq. "Anyone else using robotlegs and as3signals find things to work like magic? Blowing my mind." -- "ninjaparade":http://twitter.com/ninjaparade/statuses/10953993394
+
+bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
