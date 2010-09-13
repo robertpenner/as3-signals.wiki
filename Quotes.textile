@@ -4,4 +4,10 @@ bq. "Used as3signals from @robpenner for the first time on the weekend. Clean an
 
 bq. "Revamping my AS3 framework to use AS3 Signals. Should help out a lot with all of my current Flash projects." -- "liquidplastik":http://twitter.com/liquidplastik/statuses/9438601446
 
-bq. "Painstaking conversion of large PureMVC app from native events to #as3signals is quite a lot of work, but worth it in terms of performance." -- "mbritton":http://twitter.com/mbritton/statuses/9440809821
+bq. "Hmm, #as3Signals is good - mad professor hat on - more later" -- "piercer":http://twitter.com/piercer/statuses/9378956974
+
+bq. "So if your place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
+
+bq. "Definitely, everybody should be using #as3Signals I love it." -- "diegoxleon":http://twitter.com/diegoxleon/statuses/9308777634
+
+bq. "#AS3Signals + #FlexUnit4 = great match. #actionscript" -- "jayfour000":http://twitter.com/jayfour000/statuses/9187239788
