@@ -19,3 +19,5 @@ bq. "AS3-Signals - fantastic utility for handling custom events." -- "bensonarts
 bq. "Robotlegs with AS3 Signals demo application(small survey app) finished, went smoother then I thought it would be. They both rock!" -- "SlevinBE":http://twitter.com/SlevinBE/statuses/9791339542
 
 bq. "updating a recent Flex project and wishing I had #as3signals in it. Resisting the temptation to rip out the events and replace'm." -- "davidortinau":http://twitter.com/davidortinau/statuses/9787095963
+
+bq. "The addOnce and removeAll methods are such wins" -- "BK4D":http://twitter.com/BK4D/statuses/10635393640
