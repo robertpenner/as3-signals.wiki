@@ -1,3 +1,4 @@
+* "AS3 Geometry":http://github.com/alecmce/as3geometry - Geometry classes using interfaces and "changed" Signals.
 * "Citrus Engine":http://citrusengine.com/ - For making 2D side-scrolling platform games in AS3.
 * "DestroyFramework":http://github.com/destroytoday/DestroyFramework - A framework of useful ActionScript classes.
 * "DestroyTwitter v2":https://destroytwitter.com/ - A compact and robust AIR Twitter app (v2 in development).
