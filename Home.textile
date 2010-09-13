@@ -4,8 +4,6 @@ It's in the early stages and I am looking for your impressions, critiques and su
 My email is info _at_ robertpenner.com.
 I'm "@robpenner on Twitter":http://twitter.com/robpenner.
 
- * "Browse source code":http://github.com/robertpenner/as3-signals/tree/master
-
 h2. Concept
 
  * A *Signal* is essentially a mini-dispatcher specific to one event, with its own array of listeners.
