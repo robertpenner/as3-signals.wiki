@@ -16,7 +16,10 @@ signal.dispatch(theEvent);   // result: theListener is called, signal now has no
  * A Signal can be initialized with optional value classes that will validate value objects on dispatch (optional):
 <pre><code>progress = new Signal(String, int);
 //later:
-progress.dispatch('The Answer', 42.5); // will throw ArgumentError
+progress.dispatch(); // will throw ArgumentError 
+progress.dispatch('The Answer'); // will throw ArgumentError 
+progress.dispatch('The Answer', 42.5); // will throw ArgumentError 
+progress.dispatch('The Answer', 42); // will succeed
 </code></pre>
 
  * If the Signal has any value classes specified, each listener is checked on `add()` to ensure it declares enough arguments for the value objects. 
