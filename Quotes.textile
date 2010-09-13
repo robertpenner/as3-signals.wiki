@@ -71,3 +71,5 @@ bq. "#FDT4 #Robotlegs #AS3Signals make for a dream team combo. Framework running
 bq. "My new social experiment/game & widget just launched. A joy to build with #robotlegs and #as3signals !" -- "stray_and_ruby":http://twitter.com/stray_and_ruby/statuses/17005644432
 
 bq. "adding unplanned features to a @robotlegs_as3 with #as3signals. fortunately those make it easier!" -- "my_chiguai":http://twitter.com/my_chiguai/statuses/19943617380
+
+bq. "Using #AS3Signals w/ #Swiz and noticed I'm creating lots of signals. OK w/ it so far. Might use sub signal packages next time." -- "foomonger":http://twitter.com/foomonger/statuses/20714652627
