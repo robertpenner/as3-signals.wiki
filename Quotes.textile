@@ -23,3 +23,5 @@ bq. "updating a recent Flex project and wishing I had #as3signals in it. Resisti
 bq. "The addOnce and removeAll methods are such wins" -- "BK4D":http://twitter.com/BK4D/statuses/10635393640
 
 bq. "AS3 Signals is brilliant (thanks @BK4D)- http://pv3d.org/2010/01/21/as3-signals-tutorial/  - ditch events now!" -- "terrypaton1":http://twitter.com/terrypaton1/status/10637360816
+
+bp. "Just switched my current project to #as3signals! yeah it really rocks ! :)" -- "quetru":http://twitter.com/quetru/statuses/10678391795
