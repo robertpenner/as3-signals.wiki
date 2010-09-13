@@ -35,6 +35,7 @@ h3. Robotlegs
 * "RobotSignals: Combining RobotLegs with Robert Penner’s Signals":http://richtextformat.co.uk/blog/?p=445 - "Richard Willis":http://richtextformat.co.uk/blog/?page_id=60
 * "SWFAddress + AS3Signals + RobotLegs Demo":http://www.kilometer0.com/blog/2010/03/27/swfaddress-as3signals-robotlegs-demo/ - "Kilometer0":http://www.kilometer0.com/about.php
 * "Robotlegs View/Mediator Abstraction Using Signals":http://www.martinbjeld.com/tips-and-tricks/robotlegs-abstracts/ - "Martin Bjeld":http://www.martinbjeld.com
+* "Authentication Example 2.0 – Flex SDK 4.1, Zend 1.10.7, RobotLegs and AS3 Signals":http://www.keithcraigo.com/archives/386 - "Keith Craigo":http://www.keithcraigo.com/
 
 h3. Swiz
 
