@@ -1,6 +1,6 @@
  * -listener priorities- (done)
  * -allowing additional parameters on dispatch()- (done)
- * figure out when an event should be cloned
+ * -figure out when an event should be cloned- (done)
  * stopping propagation
  * preventing default behavior
  * creating "SimpleEvent" and/or "SimpleSignal" for core dispatching without bubbling, etc.
