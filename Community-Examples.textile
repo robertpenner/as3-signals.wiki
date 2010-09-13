@@ -23,6 +23,7 @@ h3. Robotlegs
 * "Demo for xrope using Minimal Comps, Robotlegs and AS3 Signals":http://eidiot.net/en/2010/03/17/demo-for-xrope/ - "eidiot":http://twitter.com/eidiot
 * "Robotlegs and Signals Talk":http://flashbrighton.org/?p=524 - "Flash Brighton":http://flashbrighton.org
 * "Why Robotlegs benefits from AS3-Signals":http://markstar.co.uk/blog/2010/flashplatform/why-robotlegs-benefits-from-as3-signals/ - "Mark Starling":http://twitter.com/mark_star
+* "Robotlegs and AS3Signals Example":http://www.newtriks.com/?p=785 - "Simon Bailey":http://twitter.com/newtriks
 
 h3. Swiz
 
