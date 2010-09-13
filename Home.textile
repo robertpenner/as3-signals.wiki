@@ -2,11 +2,6 @@ h1. Signals: Think outside the Event.
 
 *Signals* are light-weight, strongly-typed AS3 messaging tools, inspired by "C# events":http://en.wikipedia.org/wiki/C_Sharp_syntax#Events and  "signals/slots":http://en.wikipedia.org/wiki/Signals_and_slots in Qt. 
 
-
-I am still looking for impressions, critiques and suggestions.  
-My email is info _at_ robertpenner.com.
-I'm "@robpenner on Twitter":http://twitter.com/robpenner.
-
 h2. Concept
 
  * A *Signal* is essentially a mini-dispatcher specific to one event, with its own array of listeners.
@@ -21,6 +16,12 @@ h3. [[Features]]
 h3. [[Philosophy]]
 
 h3. [[Under Consideration]]
+
+
+I am still looking for impressions, critiques and suggestions.  
+My email is info _at_ robertpenner.com.
+I'm "@robpenner on Twitter":http://twitter.com/robpenner.
+
 
 h2. Background on AS3 Events
 
