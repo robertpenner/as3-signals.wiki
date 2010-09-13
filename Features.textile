@@ -1,0 +1,24 @@
+ * Remove all event listeners:
+<pre><code>signal.removeAll();
+</code></pre>
+
+ * Retrieve the number of listeners:
+<pre><code>var numListeners:uint = signal.length;
+</code></pre>
+
+ * Listeners can be added for a one-time call and removed automatically on dispatch:
+<pre><code>signal.addOnce(theListener); // result: signal has one listener
+signal.dispatch(theEvent);   // result: theListener is called, signal now has no listeners
+</code></pre>
+
+ * Any object type can be dispatched to listeners. But using IEvent will enable full functionality.
+ * A Signal can be initialized with an event class that will validate event objects on dispatch (optional):
+<pre><code>progress = new Signal(this, ProgressEvent);
+//later:
+progress.dispatch(new NotProgressEvent()); // will throw ArgumentError
+</code></pre>
+
+ * If the Signal's event class is specified, each listener is checked on `add()` to ensure it declares at least one argument. 
+ * Signals can be placed in interfaces to indicate the events dispatched by a class.
+ * Events can bubble recursively through `.parent` independent of the display list (experimental).
+ * Code was developed test-first.
