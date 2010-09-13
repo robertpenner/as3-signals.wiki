@@ -5,7 +5,7 @@ Signals have many features not available from Flash's EventDispatcher.
 </code></pre>
 
  * Retrieve the number of listeners:
-<pre><code>signal.numListeners;
+<pre><code>trace( signal.numListeners );
 </code></pre>
 
  * Listeners can be added for a one-time call and removed automatically on dispatch:
