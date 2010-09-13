@@ -16,7 +16,7 @@ signal.dispatch(theEvent);   // result: theListener is called, signal now has no
  * Any object type can be dispatched to listeners; no flash.events.Event restriction.
  * You can dispatch your value objects themselves and avoid creating so many Event subclasses.
  * Any number of arguments can be dispatched to listeners, from zero to many.
- * A Signal can be initialized with optional value classes that will validate value objects on dispatch (optional):
+ * A Signal can be initialized with value classes that will validate value objects on dispatch (optional):
 <pre><code>// A Signal that will dispatch a String and an integer:
 progress = new Signal(String, int);
 //later:
