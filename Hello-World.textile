@@ -48,7 +48,7 @@ class Radio
 	public function set message(value:String):void
 	{
 		_message = value;
-		messageChanged.dispatch(value);
+		messageChanged.dispatch(_message);
 	}
 }
 
