@@ -1,5 +1,8 @@
+h2. General Usage
+
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
 * "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - TK Assembled
+* "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
 
 h2. Frameworks and Signals
 
@@ -19,7 +22,3 @@ h3. Swiz
 h3. FlexUnit
 
 * "FlexUnit Async test support for as3-signals":http://github.com/eidiot/as3-signals-utilities-async - "eidiot":http://twitter.com/eidiot
-
-h3. Spanish
-
-* "AS3Signals":http://blog.wikitoria.com.br/tecnologia/as3signals
