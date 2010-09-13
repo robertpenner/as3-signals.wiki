@@ -8,4 +8,4 @@ h3.  "AS3 Signals Presentation":http://www.youtube.com/user/flexatbeach#g/c/1D1D
 
 h3. "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105904 (7:07)
 
-Eric Smith has incorporated AS3 Signals in the Citrus Game Engine. In this video, he shows how to hook up to signals to respond to game events.
+Eric Smith shows how to hook up to AS3 Signals in the Citrus Game Engine to respond to game events.
