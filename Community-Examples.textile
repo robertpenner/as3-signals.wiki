@@ -3,7 +3,6 @@ h2. General Usage
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
 * "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - TK Assembled
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
-* "Robotlegs and Signals Talk":http://flashbrighton.org/?p=524 - "Flash Brighton":http://flashbrighton.org
 
 h2. Frameworks and Signals
 
@@ -13,6 +12,7 @@ h3. Robotlegs
 * "Robotlegs Image Gallery Example using AS3-Signals and the Presentation Model":http://joelhooks.com/2010/01/16/robotlegs-image-gallery-example-using-as3-signals-and-the-presentation-model/ - "Joel Hooks":http://twitter.com/jhooks
 * "Robotlegs, AS3-Signals and the SignalCommandMap Example":http://joelhooks.com/2010/02/14/robotlegs-as3-signals-and-the-signalcommandmap-example/ - "Joel Hooks":http://twitter.com/jhooks
 * "Demo for xrope using Minimal Comps, Robotlegs and AS3 Signals":http://eidiot.net/en/2010/03/17/demo-for-xrope/ - "eidiot":http://twitter.com/eidiot
+* "Robotlegs and Signals Talk":http://flashbrighton.org/?p=524 - "Flash Brighton":http://flashbrighton.org
 
 h3. Swiz
 
