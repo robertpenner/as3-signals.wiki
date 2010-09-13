@@ -50,6 +50,7 @@ bq. "@raptros_ Given what it is, though, #as3signals is the better choice for ma
 
 bq. "Ooh... Aerial-CMS + as3-signals = incredibly quick scaffolding of RIAs! Blog post to come soon" -- "dannykopping":http://twitter.com/dannykopping/statuses/20962429277
 
+bq. "I love AS3 Signals. Never realized how much work regular events were..." -- "babyC":http://twitter.com/babyC/statuses/21255690383
 
 h3. Frameworks and Signals
 
