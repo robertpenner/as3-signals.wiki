@@ -78,28 +78,8 @@ signal.dispatch(theEvent);   // result: theListener is called, signal now has no
  * Events can bubble recursively through `.parent` independent of the display list (experimental).
  * Code was developed test-first.
 
-== Philosophy ==
-
- * Removing unnecessary code feels great.
- * Composition and interfaces are favored over inheritance.
- * Events in interfaces are a good thing.
- * Event types are classes, not strings.
- * Event classes should focus on the data they contain, not on who sends them.
- * Event classes should not contain string constants that various other classes use.
- * Test-Driven Development (TDD) is essential and fun.
- * So far, not a single "static" keyword in the source.
- * No singletons.
-
 == Background on AS3 Events ==
 
  * [http://robertpenner.com/flashblog/2009/08/my-critique-of-as3-events-part-1.html My Critique of AS3 Events - Part 1]
  * [http://robertpenner.com/flashblog/2009/09/as3-events-7-things-ive-learned-from.html AS3 Events - 7 things I've learned from community]
  * [http://robertpenner.com/flashblog/2009/09/my-critique-of-as3-events-part-2.html My Critique of AS3 Events - Part 2]
-
-== TODO/TBD ==
-
- * figure out when an event should be cloned
- * listener priorities
- * stopping propagation
- * preventing default behavior
- * creating "SimpleEvent" and/or "SimpleSignal" for core dispatching without bubbling, etc.
