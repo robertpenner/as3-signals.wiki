@@ -11,6 +11,7 @@ h2. General Usage
 * "AS3Signals [Spanish]":http://blog.wikitoria.com.br/tecnologia/as3signals
 * "AS3 Signals bubbling from nested sprites":http://www.dehash.com/?p=241 - "dehash":http://www.dehash.com/
 * "Using as3Signals to delay function call by a frame":http://www.darklump.co.uk/blog/?p=341 - "Paddy Keane":http://twitter.com/paddy_keane
+* "Loading with AS3 Signals - Quick Tip":http://blog.aidentailor.net/2010/03/03/loading-with-as3-signals-quick-tip/ - "Aiden Tailor":http://blog.aidentailor.net/
 
 h2. Frameworks and Signals
 
