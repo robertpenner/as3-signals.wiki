@@ -73,3 +73,5 @@ bq. "My new social experiment/game & widget just launched. A joy to build with #
 bq. "adding unplanned features to a @robotlegs_as3 with #as3signals. fortunately those make it easier!" -- "my_chiguai":http://twitter.com/my_chiguai/statuses/19943617380
 
 bq. "Using #AS3Signals w/ #Swiz and noticed I'm creating lots of signals. OK w/ it so far. Might use sub signal packages next time." -- "foomonger":http://twitter.com/foomonger/statuses/20714652627
+
+bq. "Ok, as this project gets larger and includes more modular swfs, I kinda wish I had use #as3signals with my #robotlegs. Get it now." -- typeonerror:http://twitter.com/typeoneerror/statuses/20420978157
