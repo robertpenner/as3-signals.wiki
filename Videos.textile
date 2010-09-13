@@ -14,3 +14,8 @@ h3. "Responding to Game Events in the Citrus Game Engine":http://vimeo.com/10105
 h3. "Search Widget – Robotlegs, Signals, Flight, Minimal Comps, Yahoo Astra":http://pv3d.org/2010/04/18/search-widget-robotlegs-signals-flight-minimal-comps-yahoo-astra/ (16:49)
 
 "John Lindquist":http://twitter.com/johnlindquist integrates 5 open source libraries to build something useful in under 20 minutes. How does he do it?
+
+h3. "AsyncCommand with Robotlegs, Signals, Flight, MinimalComps":http://johnlindquist.com/2010/05/19/asynccommand-with-robotlegs-signals-flight-minimalcomps/ (16:28)
+
+"John Lindquist":http://twitter.com/johnlindquist
+
