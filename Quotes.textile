@@ -52,6 +52,14 @@ bq. "Ooh... Aerial-CMS + as3-signals = incredibly quick scaffolding of RIAs! Blo
 
 bq. "I love AS3 Signals. Never realized how much work regular events were..." -- "babyC":http://twitter.com/babyC/statuses/21255690383
 
+bq. "AS3-signals are cure for many as3 event issues, too bad they are for custom events only ;)" -- "sergebat":http://twitter.com/#!/sergebat/status/25812043849
+
+bq. "I was only flirting with AS3 Signals before, but have used it a lot the last two weeks and really dig it. No more endless event classes." -- "yapiodesign":http://twitter.com/#!/yapiodesign/status/25921833875
+
+bq. "robert penner's Signals - definitely recommend this over classic #AS3 event management" -- "nickjonastic":http://twitter.com/#!/search/as3signals%20OR%20as3-signals%20OR%20%22as3%20signals%22
+
+bq. "Reading unit tests is a great way to understand code #as3signals #asunit" -- "MattesGroeger":http://twitter.com/#!/MattesGroeger/status/25521100196
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
@@ -81,3 +89,7 @@ bq. "Using #AS3Signals w/ #Swiz and noticed I'm creating lots of signals. OK w/ 
 bq. "Ok, as this project gets larger and includes more modular swfs, I kinda wish I had use #as3signals with my #robotlegs. Get it now." -- "typeonerror":http://twitter.com/typeoneerror/statuses/20420978157
 
 bq. "Tip for Flexers that are using the SpringAS framework: best way of communicating between PresentationModel and View are AS3 Signals!Luv 'em!" -- "joristimmerman":http://twitter.com/joristimmerman/statuses/21306825638
+
+bq. "spent the day writing my first #robotlegs and #as3signals app. very favorable experience thus far..." -- "heavilyinvolved":http://twitter.com/#!/heavilyinvolved/status/26032170719
+
+
