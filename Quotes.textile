@@ -56,7 +56,7 @@ bq. "AS3-signals are cure for many as3 event issues, too bad they are for custom
 
 bq. "I was only flirting with AS3 Signals before, but have used it a lot the last two weeks and really dig it. No more endless event classes." -- "yapiodesign":http://twitter.com/#!/yapiodesign/status/25921833875
 
-bq. "robert penner's Signals - definitely recommend this over classic #AS3 event management" -- "nickjonastic":http://twitter.com/#!/search/as3signals%20OR%20as3-signals%20OR%20%22as3%20signals%22
+bq. "robert penner's Signals - definitely recommend this over classic #AS3 event management" -- "nickjonastic":http://twitter.com/#!/nickjonastic/status/26098092493
 
 bq. "Reading unit tests is a great way to understand code #as3signals #asunit" -- "MattesGroeger":http://twitter.com/#!/MattesGroeger/status/25521100196
 
