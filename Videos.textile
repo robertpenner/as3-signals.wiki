@@ -23,5 +23,8 @@ h3. "Robotlegs and Signals Code Generation":http://johnlindquist.com/2010/06/03/
 
 "John Lindquist":http://twitter.com/johnlindquist uses Ant to generates Signal subclasses and Commands to use with the "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal.
 
+h3. "Understanding NativeMappedSignal":http://johnlindquist.com/2010/07/27/understanding-nativemappedsignal/ (6:54)
+
+"John Lindquist":http://twitter.com/johnlindquist
 
 
