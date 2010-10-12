@@ -60,8 +60,11 @@ bq. "robert penner's Signals - definitely recommend this over classic #AS3 event
 
 bq. "Reading unit tests is a great way to understand code #as3signals #asunit" -- "MattesGroeger":http://twitter.com/#!/MattesGroeger/status/25521100196
 
-bq. "...is it time for AS4 now? (via @bryngfors) - I vote on native as3signals, real abstract classes and a built in singleton support." -- "@marteinn_se":http://twitter.com/#!/marteinn_se/statuses/26444074797
+bq. "...is it time for AS4 now? (via @bryngfors) - I vote on native as3signals, real abstract classes and a built in singleton support." -- "marteinn_se":http://twitter.com/#!/marteinn_se/statuses/26444074797
 
+bq. "#AS3 signals are simply brilliant! http://bit.ly/aWeby9 (tutorial by @johnlindquist)" -- "IQAndreas":http://twitter.com/#!/IqAndreas/statuses/26460553963
+
+bq. "I think this is the last project I'll be using flash events, I think that it's gonna be #AS3Signals all the way from now on" -- "vranac":http://twitter.com/#!/vranac/statuses/26526048014
 
 h3. Frameworks and Signals
 
