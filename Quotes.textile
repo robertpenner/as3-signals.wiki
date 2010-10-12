@@ -60,6 +60,9 @@ bq. "robert penner's Signals - definitely recommend this over classic #AS3 event
 
 bq. "Reading unit tests is a great way to understand code #as3signals #asunit" -- "MattesGroeger":http://twitter.com/#!/MattesGroeger/status/25521100196
 
+bq. "...is it time for AS4 now? (via @bryngfors) - I vote on native as3signals, real abstract classes and a built in singleton support." -- "@marteinn_se":http://twitter.com/#!/marteinn_se/statuses/26444074797
+
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
