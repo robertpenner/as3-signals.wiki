@@ -66,6 +66,8 @@ bq. "#AS3 signals are simply brilliant! http://bit.ly/aWeby9 (tutorial by @johnl
 
 bq. "I think this is the last project I'll be using flash events, I think that it's gonna be #AS3Signals all the way from now on" -- "vranac":http://twitter.com/#!/vranac/statuses/26526048014
 
+
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
@@ -97,5 +99,7 @@ bq. "Ok, as this project gets larger and includes more modular swfs, I kinda wis
 bq. "Tip for Flexers that are using the SpringAS framework: best way of communicating between PresentationModel and View are AS3 Signals!Luv 'em!" -- "joristimmerman":http://twitter.com/joristimmerman/statuses/21306825638
 
 bq. "spent the day writing my first #robotlegs and #as3signals app. very favorable experience thus far..." -- "heavilyinvolved":http://twitter.com/#!/heavilyinvolved/status/26032170719
+
+bq. "Ok, had modest success with #robotlegs + #as3signals today. My display objects are uncannily pristine" -- "ramio":http://twitter.com/#!/ramio/statuses/26567088149
 
 
