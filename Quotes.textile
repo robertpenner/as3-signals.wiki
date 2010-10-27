@@ -66,7 +66,7 @@ bq. "#AS3 signals are simply brilliant! http://bit.ly/aWeby9 (tutorial by @johnl
 
 bq. "I think this is the last project I'll be using flash events, I think that it's gonna be #AS3Signals all the way from now on" -- "vranac":http://twitter.com/#!/vranac/statuses/26526048014
 
-
+bq. "Finally made the switch to AS3 Signals for all tasks - loving them, and don't even need to think about it anymore - great work @robpenner" -- "thewhitewood":http://twitter.com/#!/thewhitewood/statuses/28774229419
 
 h3. Frameworks and Signals
 
