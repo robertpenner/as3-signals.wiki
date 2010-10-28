@@ -68,6 +68,9 @@ bq. "I think this is the last project I'll be using flash events, I think that i
 
 bq. "Finally made the switch to AS3 Signals for all tasks - loving them, and don't even need to think about it anymore - great work @robpenner" -- "thewhitewood":http://twitter.com/#!/thewhitewood/statuses/28774229419
 
+bq. "AS3 Signals promoted in 'game theory and design on the flash platform' #adobemax" -- "xtyler":http://twitter.com/#!/xtyler/statuses/28925897814
+
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
