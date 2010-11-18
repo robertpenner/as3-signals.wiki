@@ -17,6 +17,7 @@ h1. Projects Using Signals
 * "StarRequests":http://markstar.co.uk/blog/2010/flashplatform/actionscript/starrequests-making-modular-requests-using-as3-signals/ - Making modular requests using AS3 Signals
 * "State Machine Utility":http://github.com/neilmanuell/robotlegs-utilities-StateMachine - Finite State Machine for Robotlegs by Neil Manuell, forked from Joel Hooks' port of the PureMVC version 
 * "SWFAddress":http://www.kilometer0.com/blog/code/swfaddress-and-as3signals/ - Deep linking for Flash and Ajax.
+* "Table Cloth Game":http://www.prestonbailey.com/tools/table-cloth-game/ - Visual configurator using Maya, Papervision3D and AS3 Signals. 
 * "TwitterAspirin":http://github.com/destroytoday/TwitterAspirin - An AS3 Twitter API painkiller.
 * "UploadManager: Flash + .NET":http://snipt.org/Kgv
 * "xrope":http://eidiot.github.com/xrope/ - Simple layout library for native AS3 display objects.
