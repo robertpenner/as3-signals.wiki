@@ -72,6 +72,10 @@ bq. "AS3 Signals promoted in 'game theory and design on the flash platform' #ado
 
 bq. "the power of Signals cannot be understated. They are so much more efficient than the native AS3 event mechanism it's just ridiculous. Is there any way we can somehow add a meta attribute on Signals declared in code to have the MXML intellisense in flash builder show it like it's an event? I would love to see someone build a whole component framework for flash from the ground up using only pure Signals. Also, you might mention RoboLegs + Signals is a really good combination for larger project. We have implemented something like this on our flex 4 research app over at http://www.dedoose.com and it's been nothing sort of amazing in terms of flexibility and maintainability." -- "JTtheGeek":http://insideria.com/2010/10/an-introduction-to-as3-signals.html#comment-3429600
 
+bq. "removing listeners is so sweet in #as3signals" -- "UltraVisual":http://twitter.com/#!/UltraVisual/statuses/4105839090601984
+
+bq. "#as3signals is saving my ass." -- "mbritton":http://twitter.com/#!/mbritton/statuses/4972940634357760
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
