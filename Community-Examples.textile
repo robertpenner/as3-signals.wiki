@@ -49,6 +49,7 @@ h3. Swiz
 h3. PureMVC
 
 * "PureMVC, LICS and Signals -- A Frankenstein Framework?":http://www.dz015.com/?p=73 - "Conrad Winchester":http://www.dz015.com/?author=2
+* "SignalsCircuit for PureMVC example":https://github.com/s9tpepper/SignalsCircuit-for-PureMVC/wiki - "s9tpepper":https://github.com/s9tpepper
 
 h3. FlexUnit
 
