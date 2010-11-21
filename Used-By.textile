@@ -1,5 +1,6 @@
 h1. Projects Using Signals
 
+* "as3flobile":https://github.com/bustardcelly/as3flobile - components for mobile where mouse and keyboard are not the primary source of interaction.
 * "AS3 Geometry":http://github.com/alecmce/as3geometry - Geometry classes using interfaces and "changed" Signals.
 * "AssetLoader v2":https://github.com/Matan/AssetLoader - Multi file/asset loader using Signals instead of Events.
 * "Citrus Engine":http://citrusengine.com/ - For making 2D side-scrolling platform games in AS3.
