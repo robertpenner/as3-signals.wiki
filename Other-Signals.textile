@@ -1,1 +1,2 @@
+* "AS2 Signals":https://github.com/jSandhu/as2-signals
 * "PHP Signals":https://github.com/abeldebeer/php5signals
