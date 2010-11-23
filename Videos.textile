@@ -29,6 +29,6 @@ h3. "Understanding NativeMappedSignal":http://johnlindquist.com/2010/07/27/under
 
 h3. "AssetLoader Robotlegs Test App Video Walk-Through":http://www.matanuberstein.co.za/2010/11/assetloader-robotlegs-test-app-video-walk-through/ (13:51)
 
-"Matan Uberstein":http://www.matanuberstein.co.za
+"Matan Uberstein":http://www.matanuberstein.co.za runs through building asset queues in three different ways and just general handling of things.
 
 
