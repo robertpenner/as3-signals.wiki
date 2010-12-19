@@ -3,6 +3,7 @@ h1. Projects Using Signals
 * "as3flobile":https://github.com/bustardcelly/as3flobile - components for mobile where mouse and keyboard are not the primary source of interaction.
 * "AS3 Geometry":http://github.com/alecmce/as3geometry - Geometry classes using interfaces and "changed" Signals.
 * "AssetLoader v2":https://github.com/Matan/AssetLoader - Multi file/asset loader using Signals instead of Events.
+* "Auto Flash Class Panel":http://www.matanuberstein.co.za/2010/12/auto-flash-class-panel/ - Class and package names are generated from your library folder structure.
 * "Citrus Engine":http://citrusengine.com/ - For making 2D side-scrolling platform games in AS3.
 * "ColourFilter":http://www.matanuberstein.co.za/index.php/2010/08/colourfilter-for-displayobjects/ - API for adjusting contrast, saturation, etc.
 * "DestroyFramework":http://github.com/destroytoday/DestroyFramework - A framework of useful ActionScript classes.
