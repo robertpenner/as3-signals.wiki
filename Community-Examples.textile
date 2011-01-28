@@ -14,6 +14,7 @@ h2. General Usage
 * "Loading with AS3 Signals - Quick Tip":http://blog.aidentailor.net/2010/03/03/loading-with-as3-signals-quick-tip/ - "Aiden Tailor":http://blog.aidentailor.net/
 * "RxAs: Adding Support for Signals":http://wiki.github.com/richardszalay/rxas/example-adding-support-for-signals - "Richard Szalay":http://github.com/richardszalay
 * "An introduction to AS3 Signals":http://insideria.com/2010/10/an-introduction-to-as3-signals.html - "Aiden Taylor":http://www.oreillynet.com/pub/au/4446
+* "NativeMappedSignal":http://odoe.net/blog/?p=138 - "odoe":http://odoe.net/blog/?page_id=2
 
 h2. Frameworks and Signals
 
