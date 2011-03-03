@@ -9,6 +9,7 @@ h1. Projects Using Signals
 * "DestroyFramework":http://github.com/destroytoday/DestroyFramework - A framework of useful ActionScript classes.
 * "DestroyTwitter v2":https://destroytwitter.com/ - A compact and robust AIR Twitter app (v2 in development).
 * "Dwarf":http://github.com/destroytoday/Dwarf - A lightweight AIR screen toolbox app.
+* "Ember: A component based entity framework for Flash and Flex with DI":https://github.com/tdavies/Ember
 * "Fotolia AS3":http://code.google.com/p/fotolia-as3-api/ - API for accessing Fotolia stock photo service.
 * "iGitIt":http://github.com/theflashbum/iGitIt - A Flash Github Client.
 * "Logicly":http://logic.ly/help/about.html - Drag and drop logic gates to build simple digital circuits.
