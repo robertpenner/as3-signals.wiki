@@ -76,6 +76,7 @@ bq. "removing listeners is so sweet in #as3signals" -- "UltraVisual":http://twit
 
 bq. "#as3signals is saving my ass." -- "mbritton":http://twitter.com/#!/mbritton/statuses/4972940634357760
 
+
 h3. Frameworks and Signals
 
 bq. "So if you place a Signal in a Bean,you can Inject the Signal by Bean name,no custom signals needed,even with payload,nice #swiz #as3signals" -- "odoenet":http://twitter.com/odoenet/statuses/9348126161
@@ -110,4 +111,5 @@ bq. "spent the day writing my first #robotlegs and #as3signals app. very favorab
 
 bq. "Ok, had modest success with #robotlegs + #as3signals today. My display objects are uncannily pristine" -- "ramio":http://twitter.com/#!/ramio/statuses/26567088149
 
+bq. "Forgot to mention to @robpenner and @jhooks how many people I overheard at #360Flex talking about using #AS3Signals daily. Endorsements++" -- "Kevin Suttle":https://twitter.com/#!/kevinSuttle/statuses/58596861744906240
 
