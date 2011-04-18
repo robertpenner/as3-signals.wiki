@@ -24,5 +24,6 @@ h1. Projects Using Signals
 * "SWFAddress":http://www.kilometer0.com/blog/code/swfaddress-and-as3signals/ - Deep linking for Flash and Ajax.
 * "Table Cloth Game":http://www.prestonbailey.com/tools/table-cloth-game/ - Visual configurator using Maya, Papervision3D and Signals. 
 * "TwitterAspirin":http://github.com/destroytoday/TwitterAspirin - An AS3 Twitter API painkiller.
+* "Unicode Browser":http://toki-woki.net/p/unicode-browser/ - "CopyPasteCharacter on steroids":https://twitter.com/#!/tokiwoki/statuses/60012690818613249
 * "UploadManager: Flash + .NET":http://snipt.org/Kgv
 * "xrope":http://eidiot.github.com/xrope/ - Simple layout library for native AS3 display objects.
