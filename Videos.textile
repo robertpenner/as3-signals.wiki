@@ -31,4 +31,7 @@ h3. "AssetLoader Robotlegs Test App Video Walk-Through":http://www.matanuberstei
 
 "Matan Uberstein":http://www.matanuberstein.co.za runs through building asset queues in three different ways and just general handling of things.
 
+h3. "I <3 AS3 Signals":http://experts.adobeconnect.com/p2fxzhtckb8/ (55:48, speaking starts at 4:30)
+
+"Ben Bishop":http://twitter.com/#!/benjamminSTL
 
