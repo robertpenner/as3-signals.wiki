@@ -40,6 +40,7 @@ h3. Robotlegs
 * "Robotlegs View/Mediator Abstraction Using Signals":http://www.martinbjeld.com/tips-and-tricks/robotlegs-abstracts/ - "Martin Bjeld":http://www.martinbjeld.com
 * "Authentication Example 2.0 – Flex SDK 4.1, Zend 1.10.7, RobotLegs and AS3 Signals":http://www.keithcraigo.com/archives/386 - "Keith Craigo":http://www.keithcraigo.com/
 * "Robotlegs & Signals":http://www.dz015.com/?p=282 - Flash on the Beach 2010 presentation by "Conrad Winchester":http://www.dz015.com/
+* "Asynchronous Processes and Robotlegs":http://alecmce.com/library/asynchronous-processes-and-robotlegs - "Alec McEachran":http://twitter.com/alecmce
 
 h3. Swiz
 
