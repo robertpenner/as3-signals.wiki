@@ -41,6 +41,7 @@ h3. Robotlegs
 * "Authentication Example 2.0 – Flex SDK 4.1, Zend 1.10.7, RobotLegs and AS3 Signals":http://www.keithcraigo.com/archives/386 - "Keith Craigo":http://www.keithcraigo.com/
 * "Robotlegs & Signals":http://www.dz015.com/?p=282 - Flash on the Beach 2010 presentation by "Conrad Winchester":http://www.dz015.com/
 * "Asynchronous Processes and Robotlegs":http://alecmce.com/library/asynchronous-processes-and-robotlegs - "Alec McEachran":http://twitter.com/alecmce
+* "robotlegs modular plumbing with as3signals":http://statemachine.org/?p=492 - "Neil Manuell":http://twitter.com/neilmanuell
 
 h3. Swiz
 
