@@ -14,6 +14,7 @@ h1. Projects Using Signals
 * "iGitIt":http://github.com/theflashbum/iGitIt - A Flash Github Client.
 * "Logicly":http://logic.ly/help/about.html - Drag and drop logic gates to build simple digital circuits.
 * "Monster Ball":http://www.kongregate.com/games/dulldudegames/monster-ball - game by "Iain Lobb":http://blog.iainlobb.com/
+* "Heroes & Generals":http://www.heroesandgenerals.com/community/2510/giving-signal-to-push-robotlegs - Also uses Robotlegs.
 * "PureMVC AS3 Multicore: as3Signals branch":http://github.com/piercer/puremvc-as3-multicore/tree/as3Signals
 * "RichTextFormat-Classes":http://github.com/richtextformat/RichTextFormat-Classes - See "SignalBox":http://github.com/richtextformat/RichTextFormat-Classes/blob/master/uk/co/richtextformat/signals/SignalBox.as
 * "SignalCommandMap":http://github.com/joelhooks/signals-extensions-CommandSignal - Robotlegs extension to facilitate the use of Signals with Robotlegs commands 
