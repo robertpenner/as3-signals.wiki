@@ -2,3 +2,4 @@
 * "PHP5 Signals":https://github.com/abeldebeer/php5signals
 * "JS Signals":https://github.com/millermedeiros/js-signals
 * "Java Signals":http://github.com/paulmoore/Java-Signals
+* "Python Signals":https://github.com/c0dem4gnetic/PySignals
