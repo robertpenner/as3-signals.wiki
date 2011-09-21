@@ -78,6 +78,8 @@ bq. "#as3signals is saving my ass." -- "mbritton":http://twitter.com/#!/mbritton
 
 bq. "Refactoring my Library… You GOTTA love AS3Signals! It's crazy easy and works on every object. I wish this was the Event-system in AS3 ;)" -- "ypmits":https://twitter.com/#!/ypmits/status/112173934681653248
 
+bq. "Can someone fork http://www.starling-framework.org/ and replace all the events with as3-signals? If I'm getting a new display list, I want new events too." -- "joshtynjala":https://twitter.com/#!/joshtynjala/status/116380902409506816
+
 
 h3. Frameworks and Signals
 
