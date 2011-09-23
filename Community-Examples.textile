@@ -42,6 +42,7 @@ h3. Robotlegs
 * "Robotlegs & Signals":http://www.dz015.com/?p=282 - Flash on the Beach 2010 presentation by "Conrad Winchester":http://www.dz015.com/
 * "Asynchronous Processes and Robotlegs":http://alecmce.com/library/asynchronous-processes-and-robotlegs - "Alec McEachran":http://twitter.com/alecmce
 * "robotlegs modular plumbing with as3signals":http://statemachine.org/?p=492 - "Neil Manuell":http://twitter.com/neilmanuell
+* "UI mediation sucks. Mediate behaviours, not views.":http://justinjmoses.wordpress.com/2011/08/07/ui-mediation-sucks-mediate-behaviours-not-views/ - "Justin J. Moses":http://twitter.com/justinjmoses
 
 h3. Swiz
 
