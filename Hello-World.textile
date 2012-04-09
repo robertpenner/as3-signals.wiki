@@ -1,7 +1,7 @@
 In this code example, Radio broadcasts a String to MessageListener, using a messageChanged Signal.
 This code can be compiled as an application with mxmlc or as a document class in Flash Professional.
 
-<pre><code>
+```as3
 package
 {
 	import org.osflash.signals.Signal;
@@ -61,4 +61,4 @@ class MessageListener
 		trace('heard message: ' + message);
 	}
 }
-</code></pre>
+```
