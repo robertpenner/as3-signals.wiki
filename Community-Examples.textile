@@ -1,6 +1,6 @@
 h2. General Usage
 
-* "AS3 Signals Tutorial":http://pv3d.org/2010/01/21/as3-signals-tutorial/ - "John Lindquist":http://twitter.com/johnlindquist
+* "AS3 Signals Tutorial <sup>[Dead Link]</sup>":http://pv3d.org/2010/01/21/as3-signals-tutorial/ - "John Lindquist":http://twitter.com/johnlindquist
 * "Introducing the XMLLoader class [uses Signals]":http://destroytoday.com/blog/2010/01/introducing-the-xmlloader-class/ - "Jonnie Hallman":http://twitter.com/destroytoday
 * "Example using flash.net.Socket":http://blog.tkassembled.com/83/ - "TK Assembled":http://blog.tkassembled.com/
 * "IVisible Interface with Signals":http://snipt.org/wSm - "Diego Ponce de León":http://twitter.com/diegoxleon
@@ -13,9 +13,9 @@ h2. General Usage
 * "Using as3Signals to delay function call by a frame":http://www.darklump.co.uk/blog/?p=341 - "Paddy Keane":http://twitter.com/paddy_keane
 * "Loading with AS3 Signals - Quick Tip":http://blog.aidentailor.net/2010/03/03/loading-with-as3-signals-quick-tip/ - "Aiden Tailor":http://blog.aidentailor.net/
 * "RxAs: Adding Support for Signals":https://github.com/richardszalay/rxas/wiki/Example:-Adding-support-for-Signals - "Richard Szalay":http://github.com/richardszalay
-* "An introduction to AS3 Signals":http://insideria.com/2010/10/an-introduction-to-as3-signals.html - "Aiden Taylor":http://www.oreillynet.com/pub/au/4446
+* "An introduction to AS3 Signals <sup>[Dead Link]</sup>":http://insideria.com/2010/10/an-introduction-to-as3-signals.html - "Aiden Taylor":http://www.oreillynet.com/pub/au/4446
 * "NativeMappedSignal":http://odoe.net/blog/?p=138 - "odoe":http://odoe.net/blog/?page_id=2
-* "AS3 Signals: An Introduction":http://www.blog.rivellomultimediaconsulting.com/posts/as3-signals-introduction-presentation - "Samuel Rivello":http://www.blog.rivellomultimediaconsulting.com/about
+* "AS3 Signals: An Introduction <sup>[Dead Link]</sup>":http://www.blog.rivellomultimediaconsulting.com/posts/as3-signals-introduction-presentation - "Samuel Rivello":http://www.blog.rivellomultimediaconsulting.com/about
 
 h2. Frameworks and Signals
 
